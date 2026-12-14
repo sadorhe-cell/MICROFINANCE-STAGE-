@@ -1,16 +1,16 @@
 {
   "id": "./",
-  "name": "የመንፈሳዊ ማህበራት ሙሉ ሲስተም",
-  "short_name": "ማህበራት",
-  "description": "የመንፈሳዊ ማህበራት አባላት፣ ቃለ ጉባኤ፣ ገቢና ወጪ፣ የጽዋ ተራና ስልጠና አስተዳደር",
+  "name": "ዘመናዊ የማይክሮ ፋይናንስ ሲስተም — ብድርና ቁጠባ",
+  "short_name": "ብድርና ቁጠባ",
+  "description": "የአባላት፣ ቁጠባ፣ ብድርና ክፍያ ማስተዳደሪያ",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
   "lang": "am",
   "dir": "ltr",
-  "background_color": "#1a4d2e",
-  "theme_color": "#1a4d2e",
+  "background_color": "#1d4ed8",
+  "theme_color": "#1d4ed8",
   "categories": [
     "education",
     "productivity"

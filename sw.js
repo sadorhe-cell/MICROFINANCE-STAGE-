@@ -1,10 +1,10 @@
-/* የመንፈሳዊ ማህበራት ሙሉ ሲስተም — Service Worker (ከመስመር ውጪ መጠቀሚያ)
+/* ዘመናዊ የማይክሮ ፋይናንስ ሲስተም — ብድርና ቁጠባ — Service Worker (ከመስመር ውጪ መጠቀሚያ)
  * ደህንነት፦ የሚይዘው ከዚሁ አድራሻ (same-origin) የመጡ GET ጥያቄዎችን ብቻ ነው። ወደ Google Apps Script/ውጫዊ አድራሻ የሚሄድ ማንኛውም ጥያቄ
  * (የግል ዳታ፣ POST) በፍጹም አይያዝም/አይቀመጥም። */
-const VERSION='mahberat-v2';
+const VERSION='microfinance-v6';
 const SHELL=['./','index.html','manifest.json','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
-self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.indexOf('mahberat-')===0&&k!==VERSION).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.indexOf('microfinance-')===0&&k!==VERSION).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('message',e=>{if(e.data==='skipWaiting')self.skipWaiting()});
 self.addEventListener('fetch',e=>{
   const r=e.request;if(r.method!=='GET')return;
